@@ -4,7 +4,7 @@ import { FiSearch } from "react-icons/fi";
 
 export const SearchBar = () => {
   return (
-    <div className='relative w-64 bg-gray-100 rounded-sm'>
+    <div className='relative w-full md:w-64 bg-gray-100 rounded-sm'>
     <input
       type="text"
       placeholder="What are you looking for?"
