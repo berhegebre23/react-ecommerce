@@ -6,6 +6,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
+import { Navbar } from './components/Navbar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,7 +14,7 @@ function App() {
   return (
     <>
    <Router>
-   
+   <Navbar />
    <div className="container mx-auto p-4">
     <Routes>
           <Route path="/" element={<Home />} />
