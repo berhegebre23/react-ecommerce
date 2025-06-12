@@ -1,18 +1,22 @@
 import React from 'react'
+import { NavLink } from 'react-router-dom';
+import GooglePlay from '../assets/google-play-store-logo.svg';
+import AppStore from '../assets/appstore.svg';
+import QRCode from '../assets/Qrcode.svg';
+
 import {
     FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn,} from 'react-icons/fa';
-  import { NavLink } from 'react-router-dom';
 
 
 export const Footer = () => {
   return (
     <footer className=" bg-black text-gray-700  mt-10 ">
     
-    <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pt-12">
+    <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pt-12 px-4 justify-between">
       {/* Support */}
-      <div>
+      <div className='flex flex-col items-center md:items-start'>
         <h3 className="text-white font-medium text-xl mb-6">Support</h3>
-        <ul className="text-white space-y-2 text-sm">
+        <ul className="text-white space-y-2 text-sm text-center md:text-start">
           <li><a href="#" className="hover:underline">Addis Ababa, Ethiopia</a></li>
           <li><a href="#" className="hover:underline">berrygebre@adler.cx</a></li>
           <li><a href="#" className="hover:underline">+1111-1111-1111</a></li>
@@ -20,9 +24,9 @@ export const Footer = () => {
       </div>
 
       {/* Account */}
-      <div>
+      <div className='flex flex-col items-center md:items-start'>
         <h3 className="text-white font-medium text-xl mb-6">Account</h3>
-        <ul className="text-white space-y-2 text-sm">
+        <ul className="text-white space-y-2 text-sm text-center md:text-start">
           <li><a href="#" className="hover:underline">My Account</a></li>
           <li><a href="#" className="hover:underline">Login / Register</a></li>
           <li><a href="#" className="hover:underline">Cart</a></li>
@@ -32,9 +36,9 @@ export const Footer = () => {
       </div>
 
       {/* Quick Link */}
-      <div>
+      <div className='flex flex-col items-center md:items-start'>
         <h3 className="text-white font-medium text-xl mb-6">Quick Link</h3>
-        <ul className="space-y-3 text-sm text-white">
+        <ul className="space-y-3 text-sm text-white text-center md:text-start">
           <li><a href="#" className="hover:underline">Privacy Policy</a></li>
           <li><a href="#" className="hover:underline">Terms Of Use</a></li>
           <li><a href="#" className="hover:underline">FAQ</a></li>
@@ -44,20 +48,23 @@ export const Footer = () => {
       </div>
 
       {/* Download App */}
-      <div >
+      <div className='flex flex-col w-full space-x-4 items-center md:items-start grow-1'>
         <h3 className=" text-white font-medium text-xl mb-6">Download App</h3>
-        <p className="text-white text-sm mb-4">Save $3 with App New User Only</p>
-        <div className="text-white flex items-center space-x-4 mb-4">
+        <p className="text-white text-sm mb-4  flex-shrink-1">Save $3 with App New User Only</p>
+        
+        <div className="text-white flex items-center space-x-4 mb-4 flex-shrink-0">
           {/* QR Code */}
-          <img src="/qr.png" alt="QR Code" className="w-16 h-16" />
-          <div className="flex flex-col space-y-2">
-            <img src="/google-play.png" alt="Google Play" className="h-8" />
-            <img src="/app-store.png" alt="App Store" className="h-8" />
+          <div className='flex-shrink-1'>
+            <img src={QRCode} alt="QR Code" className="sm:w-[96px] h-auto object-contain" />
+          </div>
+          <div className="flex flex-col justify-between h-full">
+            <img src={GooglePlay} alt="Google Play" className="w-[120px] h-auto object-contain" />
+            <img src={AppStore} alt="App Store" className="w-[120px] h-auto object-contain" />
           </div>
         </div>
 
         {/* Social Icons */}
-        <div className="flex space-x-2 mt-4 justify-evenly">
+        <div className="flex md:w-full mx-auto mt-4 justify-around flex-shrink-1">
           <a href="#" className="text-white hover:text-black">
             <FaFacebookF size={24} />
           </a>
@@ -71,16 +78,17 @@ export const Footer = () => {
             <FaLinkedinIn size={24} />
           </a>
         </div>
+      
       </div>
+
+
     </div>
 
 
-
   
-    <div className="h-[0.5px] bg-gray-300 mt-8" />
+    <div className="h-[0.5px] bg-gray-300 mt-8 opacity-20" />
 
-
-    <div className="flex justify-center items-center text-sm text-gray-500 py-5">
+    <div className="flex justify-center items-center text-sm text-white opacity-30 py-5">
      &copy; {new Date().getFullYear()} Ecommerce. All rights reserved.
     </div>
   </footer>
