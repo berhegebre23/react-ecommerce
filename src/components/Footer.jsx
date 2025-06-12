@@ -10,7 +10,7 @@ import {
 
 export const Footer = () => {
   return (
-    <footer className=" bg-black text-gray-700  mt-10 ">
+    <footer className=" bg-black text-gray-700  ">
     
     <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pt-12 px-4 justify-between">
       {/* Support */}

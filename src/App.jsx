@@ -13,16 +13,18 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen justify-between">
    <Router>
-   <Navbar />
-   <div className="container mx-auto p-4">
-    <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="*" element={<NotFound />} />
-    </Routes>
-   </div>
-   <Footer/>
+    <Navbar />
+    
+    <div className="container mx-auto">
+      <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="*" element={<NotFound />} />
+      </Routes>
+    </div>
+    
+    <Footer/>
    </Router>
     </div>
   )
