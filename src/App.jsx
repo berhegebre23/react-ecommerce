@@ -7,12 +7,13 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
 import { Navbar } from './components/Navbar'
+import { Footer } from './components/Footer'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
    <Router>
    <Navbar />
    <div className="container mx-auto p-4">
@@ -21,9 +22,9 @@ function App() {
           <Route path="*" element={<NotFound />} />
     </Routes>
    </div>
-
+   <Footer/>
    </Router>
-    </>
+    </div>
   )
 }
 
