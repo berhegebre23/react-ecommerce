@@ -48,7 +48,7 @@ export const Footer = () => {
       </div>
 
       {/* Download App */}
-      <div className='flex flex-col w-full space-x-4 items-center md:items-start grow-1'>
+      <div className='flex flex-col w-full space-x-4 items-center md:items-start'>
         <h3 className=" text-white font-medium text-xl mb-6">Download App</h3>
         <p className="text-white text-sm mb-4  flex-shrink-1">Save $3 with App New User Only</p>
         
@@ -64,17 +64,17 @@ export const Footer = () => {
         </div>
 
         {/* Social Icons */}
-        <div className="flex md:w-full mx-auto mt-4 justify-around flex-shrink-1">
-          <a href="#" className="text-white hover:text-black">
+        <div className="flex w-[200px]  md:w-full mx-auto mt-4 justify-around">
+          <a href="#" className="text-white hover:text-gray-500">
             <FaFacebookF size={24} />
           </a>
-          <a href="#" className="text-white hover:text-black">
+          <a href="#" className="text-white hover:text-gray-500">
             <FaTwitter size={24} />
           </a>
-          <a href="#" className="text-white hover:text-black">
+          <a href="#" className="text-white hover:text-gray-500">
             <FaInstagram size={24} />
           </a>
-          <a href="#" className=" text-white hover:text-black">
+          <a href="#" className=" text-white hover:text-gray-500">
             <FaLinkedinIn size={24} />
           </a>
         </div>
