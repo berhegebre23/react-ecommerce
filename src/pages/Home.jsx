@@ -1,10 +1,11 @@
 import React from 'react'
+import { HeroBanner } from '../components/HeroBanner'
 
 function Home() {
   return (
     <div>
-        <h1 className="text-2xl font-semibold mb-4">Products</h1>
-    {/* Product list will go here */}</div>
+     <HeroBanner/>
+    </div>
   )
 }
 
