@@ -8,6 +8,7 @@ import Home from './pages/Home'
 import NotFound from './pages/NotFound'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
+import { Contact } from './pages/Contact'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,6 +21,7 @@ function App() {
     <div className="container mx-auto">
       <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
