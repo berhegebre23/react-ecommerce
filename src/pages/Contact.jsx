@@ -53,24 +53,28 @@ export const Contact = () => {
             <form  className="flex flex-col gap-4">
         
             <div className="flex flex-col md:flex-row md:gap-4">
-                <input
+               
+               <input
                 type="text"
                 name="name"
                 placeholder="Your Name *"
                 className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
                 />
+
                 <input
                 type="email"
                 name="email"
                 placeholder="Your Email *"
                 className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
                 />
+
                 <input
                 type="tel"
                 name="phone"
                 placeholder="Your Phone *"
                 className="w-full md:flex-1 p-3  bg-gray-100  rounded focus:outline-none "
                 />
+                
             </div>
 
             <textarea
@@ -81,12 +85,12 @@ export const Contact = () => {
             ></textarea>
 
             <div className="flex justify-center md:justify-end">
-                    <button
+                   <button
                     type="submit"
                     className="bg-[#DB4444] text-white text-base px-10 py-3 rounded">
                     Send Massage
-                    </button>
-                </div>
+                   </button>
+             </div>
 
             </form>
         </div>
