@@ -7,10 +7,10 @@ import CircleMail from '../assets/icons-mail.svg';
 
 export const Contact = () => {
   return (
-    <div className="w-full px-4 py-14 flex justify-center">
+    <div className="w-full px-4 py-18 flex justify-center">
       <div className="w-full max-w-screen rounded-lg  overflow-hidden flex flex-col md:flex-row md:gap-x-4">
         
-        <div className=" w-full md:w-1/3 p-6 border border-gray-200 rounded">
+        <div className=" w-full md:w-1/3 p-6 border border-gray-200 rounded mb-12 md:mb-0">
           
           <div className="flex items-center space-x-4 mb-6">
            
@@ -57,13 +57,13 @@ export const Contact = () => {
                 type="text"
                 name="name"
                 placeholder="Your Name *"
-                className="w-full md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
+                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
                 />
                 <input
                 type="email"
                 name="email"
                 placeholder="Your Email *"
-                className="w-full md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
+                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
                 />
                 <input
                 type="tel"
@@ -80,7 +80,7 @@ export const Contact = () => {
                 className="w-full my-6 p-2  bg-gray-100  rounded focus:outline-none"
             ></textarea>
 
-            <div className="flex justify-end">
+            <div className="flex justify-center md:justify-end">
                     <button
                     type="submit"
                     className="bg-[#DB4444] text-white text-base px-10 py-3 rounded">
