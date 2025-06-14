@@ -86,7 +86,7 @@ export const ProductCard = ({ product }) => {
         
     
       <div className="px-4 py-2">
-        <h3 className="text-base font-medium text-black">{product.name}</h3>
+        <h3 className="text-base font-medium text-black">{product.title}</h3>
         <p className="text-[#DB4444] font-medium ">${product.price}</p>
 
         <div className="flex items-center space-x-2 mt-1">
