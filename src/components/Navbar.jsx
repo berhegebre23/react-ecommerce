@@ -72,18 +72,6 @@ export const Navbar = () => {
               <SearchBar />
             </div>
 
-            {/*
-            <NavLink to="/bookmarks">
-              <FiHeart className="hidden md:block" size={20} />
-            </NavLink>
-
-            <NavLink to="/checkout">
-              <FiShoppingCart
-                className="hidden md:block cursor-pointer"
-                size={20}
-              />
-            </NavLink>
-       */}
             <NavLink to="/bookmarks">
               <div className="relative hidden md:block">
                 <FiHeart size={20} />
@@ -96,9 +84,7 @@ export const Navbar = () => {
             </NavLink>
             <NavLink to="/checkout">
               <div
-                className="relative hidden md:block cursor-pointer"
-                onClick={() => navigate("/checkout")}
-              >
+                className="relative hidden md:block cursor-pointer">
                 <FiShoppingCart size={20} />
                 {cartItems.length > 0 && (
                   <span className="absolute -top-2 -right-2 bg-black text-white text-xs px-1.5 py-0.5 rounded-full">
