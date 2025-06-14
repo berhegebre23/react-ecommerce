@@ -28,8 +28,9 @@ export const ProductDetail = () => {
   if (!product) return <p className="text-center">Loading...</p>;
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-8 flex gap-8">
-      <div className="w-3/5 grid grid-cols-5 gap-6">
+    <div className="flex max-w-7xl mx-auto px-4 py-8 flex-col md:flex-row gap-8">
+      <div className="w-full md:w-3/5 grid grid-cols-5 gap-6">
+       
         <div className="col-span-1 flex flex-col gap-y-4">
           {[...Array(4)].map((_, index) => (
             <img
@@ -49,8 +50,9 @@ export const ProductDetail = () => {
           />
         </div>
       </div>
+      <hr className=" h-[0.5px] my-8 bg-black opacity-50 block md:hidden" />
 
-      <div className="w-2/5 flex px-3 flex-col space-y-4">
+      <div className="w-full md:w-2/5 flex px-3 flex-col space-y-4">
         <h1 className="text-2xl font-bold">{product.title}</h1>
 
         <div className="flex items-center gap-2 text-sm text-gray-600">

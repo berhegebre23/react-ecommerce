@@ -16,8 +16,8 @@ export const ExploreProductsSection = () => {
       .then((data) => setProducts(data));
   }, []);
 
-  const firstRow = products.slice(0, 6);
-  const secondRow = products.slice(6, 12);
+  const firstRow = products.slice(8, 14);
+  const secondRow = products.slice(14, 20);
 
   const handlePrev = () => {
     if (swiperInstance) swiperInstance.slidePrev();
