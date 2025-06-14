@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { FiHeart, FiEye,  } from 'react-icons/fi';
 import { AiFillStar, AiOutlineStar } from 'react-icons/ai';
 import { BsStarHalf } from 'react-icons/bs';
+import { Link } from 'react-router-dom';
 
 
 
@@ -50,29 +51,39 @@ export const ProductCard = ({ product }) => {
       >
         
         <div className="relative w-full rounded-sm bg-gray-100 h-64 overflow-hidden">
-          <div className="flex justify-center h-full items-center px-12 py-4">
-          <img
-            src={ imageSrc || PlaceHolderImage}
-            alt={product.name}
-            onError={handleImageError}
-            className="w-full h-full object-contain"
-          /></div>
- 
-          <div className="absolute top-2 right-2 flex flex-col space-y-2 z-10">
-            <button className="bg-white p-2 rounded-full shadow hover:bg-gray-100">
-              <FiHeart size={15} />
-            </button>
-            <button className="bg-white p-2 rounded-full shadow hover:bg-gray-100">
-              <FiEye size={15} />
-            </button>
-          </div>
+          
+        <Link to={`/product/${product.id}`} className="block">
+
+            <div className="flex justify-center h-full items-center px-12 py-4">
+            
+            <img
+              src={ imageSrc || PlaceHolderImage}
+              alt={product.name}
+              onError={handleImageError}
+              className="w-full h-full object-contain"
+            />
+            </div>
   
-          {hovered && (
-            <button className="absolute bottom-0 w-full bg-black  text-white text-base font-medium py-3">
-              Add to Cart
-            </button>
-          )}
+            <div className="absolute top-2 right-2 flex flex-col space-y-2 z-10">
+              <button className="bg-white p-2 rounded-full shadow hover:bg-gray-100">
+                <FiHeart size={15} />
+              </button>
+              <button className="bg-white p-2 rounded-full shadow hover:bg-gray-100">
+                <FiEye size={15} />
+              </button>
+            </div>
+    
+            {hovered && (
+              <button className="absolute bottom-0 w-full bg-black  text-white text-base font-medium py-3">
+                Add to Cart
+              </button>
+            )}
+
+        </Link>
+
         </div>
+
+        
     
       <div className="px-4 py-2">
         <h3 className="text-base font-medium text-black">{product.name}</h3>
@@ -82,6 +93,7 @@ export const ProductCard = ({ product }) => {
           {renderStars()}
           <span className="text-sm font-medium text-black opacity-50  ">({product.ratingCount || 0})</span>
         </div>
+
       </div>
       </div>
     );

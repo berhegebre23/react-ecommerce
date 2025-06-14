@@ -9,6 +9,7 @@ import NotFound from './pages/NotFound'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { Contact } from './pages/Contact'
+import {ProductDetail} from './components/ProductDetail'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -22,6 +23,7 @@ function App() {
       <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/product/:id" element={<ProductDetail />} />
             <Route path="*" element={<NotFound />} />
       </Routes>
     </div>
