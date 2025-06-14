@@ -1,8 +1,11 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import Button from '../components/Button.jsx'
+import { useNavigate } from 'react-router-dom';
 
 function NotFound() {
+  const navigate = useNavigate();
+
   return (
     <div className="h-[65vh] flex flex-col  items-center justify-between text-center  bg-white">
 
@@ -15,7 +18,7 @@ function NotFound() {
             
             <Button
                 label="Back to home page"
-                onClick={() => navigate("#")}
+                onClick={() => navigate("/")}
                 variant="primary"
                 size="lg"
                 rounded="sm"

@@ -7,11 +7,13 @@ import "swiper/css/navigation";
 import { Navigation } from "swiper/modules";
 import Button from "./Button.jsx";
 import { ProductCard } from "./ProductCard.jsx";
+import { useNavigate } from 'react-router-dom';
 
 
 export const FlashSalesSection = () => {
   const [swiperInstance, setSwiperInstance] = useState(null);
   const [flashyProducts, setProducts] = useState([]);
+  const navigate = useNavigate();
 
   useEffect(() => {
     fetch("https://fakestoreapi.com/products?limit=8")
@@ -56,7 +58,7 @@ export const FlashSalesSection = () => {
       <div className="flex items-center justify-center">
         <Button
           label="View All Products"
-          onClick={() => navigate("#")}
+          onClick={() => navigate("/products/all")}
           variant="primary"
           size="lg"
           rounded="sm"

@@ -7,8 +7,6 @@ import { Link } from "react-router-dom";
 import PlaceHolderImage from "../assets/product-placeholder-images.webp";
 
 export const ProductCard = ({ product }) => {
-  if (!product) return null;
-
   const [hovered, setHovered] = useState(false);
   const [imageSrc, setImageSrc] = useState(product.image);
 

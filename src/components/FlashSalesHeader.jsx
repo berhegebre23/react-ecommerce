@@ -13,16 +13,14 @@ export const FlashSalesHeader = ({
   return (
     <div className="flex h-full justify-between gap-4 w-full flex-[1] items-stretch">
       <div className="flex flex-col gap-2 flex-1 justify-between">
-      {subtitle && (
+        {subtitle && (
           <div className="flex items-center gap-2">
             <div className="w-5 h-7 bg-[#DB4444] rounded-sm" />
             <p className="text-base font-semibold">{subtitle}</p>
           </div>
         )}
 
-        <h2 className="text-3xl sm:text-xl md:text-4xl font-medium">
-        {title}
-        </h2>
+        <h2 className="text-3xl sm:text-xl md:text-4xl font-medium">{title}</h2>
       </div>
 
       {showCountdown && (
@@ -31,25 +29,27 @@ export const FlashSalesHeader = ({
         </div>
       )}
 
-      <div className="flex flex-[1] md:flex-[2]  ml-4 justify-end">
-        <div className="flex">
-          <button
-            onClick={onPrev}
-            className=" flex justify-center m-auto p-3  bg-gray-100 rounded-full hover:bg-gray-200 transition "
-          >
-            <FaArrowLeft size={15} />
-          </button>
+      {showNavigation && (
+        <div className="flex flex-[1] md:flex-[2]  ml-4 justify-end">
+          <div className="flex">
+            <button
+              onClick={onPrev}
+              className=" flex justify-center m-auto p-3  bg-gray-100 rounded-full hover:bg-gray-200 transition "
+            >
+              <FaArrowLeft size={15} />
+            </button>
 
-          <span className="w-2" />
+            <span className="w-2" />
 
-          <button
-            onClick={onNext}
-            className=" flex justify-center m-auto p-3 bg-gray-100  rounded-full hover:bg-gray-200 transition "
-          >
-            <FaArrowRight size={15} />
-          </button>
+            <button
+              onClick={onNext}
+              className=" flex justify-center m-auto p-3 bg-gray-100  rounded-full hover:bg-gray-200 transition "
+            >
+              <FaArrowRight size={15} />
+            </button>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 };

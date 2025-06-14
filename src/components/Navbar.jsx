@@ -70,7 +70,9 @@ export const Navbar = () => {
               <SearchBar />
             </div>
 
+            <NavLink to="/bookmarks">
             <FiHeart className="hidden md:block" size={20} />
+            </NavLink>
             <NavLink to="/checkout">
               <FiShoppingCart
                 className="hidden md:block cursor-pointer"

@@ -6,10 +6,11 @@ import "swiper/css/navigation";
 import { ProductCard } from "../components/ProductCard";
 import { FlashSalesHeader } from "./FlashSalesHeader";
 import Button from "./Button";
+import { useNavigate } from 'react-router-dom';
 
 export const ExploreProductsSection = () => {
   const [products, setProducts] = useState([]);
-
+  const navigate = useNavigate();
   useEffect(() => {
     fetch("https://fakestoreapi.com/products?limit=20")
       .then((res) => res.json())
@@ -19,13 +20,6 @@ export const ExploreProductsSection = () => {
   const firstRow = products.slice(8, 14);
   const secondRow = products.slice(14, 20);
 
-  const handlePrev = () => {
-    if (swiperInstance) swiperInstance.slidePrev();
-  };
-
-  const handleNext = () => {
-    if (swiperInstance) swiperInstance.slideNext();
-  };
   return (
     <section className="max-w-7xl mx-auto px-4 py-10">
       <FlashSalesHeader
@@ -33,8 +27,8 @@ export const ExploreProductsSection = () => {
         subtitle="Our Products"
         showCountdown={false}
         showNavigation={true}
-        onPrev={handlePrev}
-        onNext={handleNext}
+        onPrev={null}
+        onNext={null}
       />
       <Swiper
         slidesPerView={4}
@@ -75,7 +69,7 @@ export const ExploreProductsSection = () => {
       <div className="flex my-8 items-center justify-center">
         <Button
           label="View All Products"
-          onClick={() => navigate("#")}
+          onClick={() => navigate('/checkout')}
           variant="primary"
           size="lg"
           rounded="sm"

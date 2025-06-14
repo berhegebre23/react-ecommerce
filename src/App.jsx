@@ -1,6 +1,3 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
@@ -13,7 +10,6 @@ import { ProductDetail } from "./components/ProductDetail";
 import { CheckoutPage } from "./pages/CheckoutPage";
 
 function App() {
-  const [count, setCount] = useState(0);
 
   return (
     <div className="flex flex-col min-h-screen justify-between">
