@@ -19,6 +19,7 @@ export const MobileSidebar = ({isOpen, onClose}) => {
       <nav className="mt-6 flex flex-col space-y-4 text-lg">
         <a href="/" className="hover:underline text-white">Home</a>
         <a href="/contact" className="hover:underline text-white">Contact</a>
+        <a href="/checkout" className="hover:underline text-white">Checkout</a>
       </nav>
     </div>  )
 }

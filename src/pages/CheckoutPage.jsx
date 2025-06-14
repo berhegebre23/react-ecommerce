@@ -1,28 +1,34 @@
 import React, { useState } from "react";
 import { CartSummary } from "../components/CartSummary";
 
-
 const mockedItems = [
-    {
-      name: 'Red T-Shirt',
-      price: 29.99,
-      image: 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg',
-    },
-    {
-      name: 'Wireless Headphones',
-      price: 89.99,
-      image: 'https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_.jpg',
-    },
-  ];
-  
+  {
+    name: "Red T-Shirt",
+    price: 29.99,
+    image: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg",
+  },
+  {
+    name: "Wireless Headphones",
+    price: 89.99,
+    image: "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_.jpg",
+  },
+];
+
 export const CheckoutPage = () => {
   const [saveInfo, setSaveInfo] = useState(false);
 
-  const InputField = ({ label, required = false, type = "text", optional = false }) => (
+  const InputField = ({
+    label,
+    required = false,
+    type = "text",
+    optional = false,
+  }) => (
     <div className="flex flex-col gap-1">
       <label className="text-base font-normal text-black opacity-40 ">
         {label} {required && <span className="text-red-500">*</span>}
-        {optional && <span className="text-gray-400 text-xs ml-1">(optional)</span>}
+        {optional && (
+          <span className="text-gray-400 text-xs ml-1">(optional)</span>
+        )}
       </label>
       <input
         type={type}
@@ -57,10 +63,9 @@ export const CheckoutPage = () => {
           </label>
         </form>
 
-        <CartSummary cartItems={mockedItems} />  
-
+        <hr className=" h-[0.5px] my-8 bg-black opacity-50 block md:hidden" />
+        <CartSummary cartItems={mockedItems} />
       </div>
     </div>
   );
 };
-
