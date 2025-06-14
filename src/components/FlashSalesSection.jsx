@@ -4,8 +4,7 @@ import { FlashSalesHeader } from "./FlashSalesHeader.jsx";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
-import { Navigation } from "swiper/modules";
-import Button from "./Button.jsx";
+import { ReusableButton } from "./ReusableButton.jsx";
 import { ProductCard } from "./ProductCard.jsx";
 import { useNavigate } from 'react-router-dom';
 
@@ -56,7 +55,7 @@ export const FlashSalesSection = () => {
       </div>
 
       <div className="flex items-center justify-center">
-        <Button
+        <ReusableButton
           label="View All Products"
           onClick={() => navigate("/products/all")}
           variant="primary"

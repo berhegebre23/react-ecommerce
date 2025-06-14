@@ -1,6 +1,6 @@
 import React from "react";
-import CountdownTimer from "./CountdownTimer";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
+import { CountdownTimer } from "./CountdownTimer";
 
 export const FlashSalesHeader = ({
   title = "Flash Sales",

@@ -1,4 +1,5 @@
 import React from 'react'
+
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import 'swiper/css';
@@ -12,6 +13,7 @@ export const HeroBanner = () => {
         'https://img.freepik.com/premium-photo/happy-black-woman-shopaholic-walking-out-big-phone-mockup_116547-45181.jpg?semt=ais_hybrid&w=740',
         'https://img.freepik.com/free-photo/cyber-monday-shopping-sales_23-2148688508.jpg?semt=ais_hybrid&w=740'
       ];
+ 
     return (
         <section className="w-full px-4 py-8">
       <div className="max-w-4xl mx-auto overflow-hidden">

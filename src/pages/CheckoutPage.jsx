@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { CartSummary } from "../components/CartSummary";
+import { CartSummary } from "@/components/CartSummary";
 
 const mockedItems = [
   {

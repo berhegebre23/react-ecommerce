@@ -6,7 +6,7 @@ import NotFound from "./pages/NotFound";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Contact } from "./pages/Contact";
-import { ProductDetail } from "./components/ProductDetail";
+import { ProductDetail } from "./pages/ProductDetail";
 import { CheckoutPage } from "./pages/CheckoutPage";
 
 function App() {
