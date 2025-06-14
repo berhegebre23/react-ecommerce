@@ -2,24 +2,34 @@ import React from "react";
 import CountdownTimer from "./CountdownTimer";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
-export const FlashSalesHeader = ({ onPrev, onNext }) => {
+export const FlashSalesHeader = ({
+  title = "Flash Sales",
+  subtitle = "Today’s",
+  showCountdown = true,
+  onPrev,
+  onNext,
+  showNavigation = true,
+}) => {
   return (
     <div className="flex h-full justify-between gap-4 w-full flex-[1] items-stretch">
       <div className="flex flex-col gap-2 flex-1 justify-between">
-
-        <div className="flex items-center gap-2">
-          <div className="w-5 h-7 bg-[#DB4444] rounded-sm" />
-          <p className="text-base font-semibold">Today’s</p>
-        </div>
+      {subtitle && (
+          <div className="flex items-center gap-2">
+            <div className="w-5 h-7 bg-[#DB4444] rounded-sm" />
+            <p className="text-base font-semibold">{subtitle}</p>
+          </div>
+        )}
 
         <h2 className="text-3xl sm:text-xl md:text-4xl font-medium">
-          Flash Sales
+        {title}
         </h2>
       </div>
 
-      <div className="hidden md:flex flex-1 gap-2 text-center justify-items-end">
-        <CountdownTimer targetDate="2026-06-31T23:59:59" />
-      </div>
+      {showCountdown && (
+        <div className="hidden md:flex flex-1 gap-2 text-center justify-items-end">
+          <CountdownTimer targetDate="2026-06-31T23:59:59" />
+        </div>
+      )}
 
       <div className="flex flex-[1] md:flex-[2]  ml-4 justify-end">
         <div className="flex">

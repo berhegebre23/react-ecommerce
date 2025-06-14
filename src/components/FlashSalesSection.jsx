@@ -57,7 +57,7 @@ export const FlashSalesSection = () => {
         </Swiper>
       </div>
 
-      <div className="flex flex-col flex-[5] bg-green-200 items-center justify-center">
+      <div className="flex flex-col flex-[5] items-center justify-center">
        
          <Button
                 label="View All Products"
