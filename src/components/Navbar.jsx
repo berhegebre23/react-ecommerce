@@ -5,10 +5,12 @@ import { FiMenu, FiHeart, FiShoppingCart, FiSearch } from "react-icons/fi";
 import { SearchBar } from "./SearchBar";
 
 import { MobileSidebar } from "./MobileSidebar";
+import { useShopStore } from "../store/useShopStore";
 
 export const Navbar = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [isMobileSearchOpen, setIsMobileSearchOpen] = useState(false);
+  const { lovedItems, cartItems } = useShopStore();
 
   useEffect(() => {
     const handleResize = () => {
@@ -70,15 +72,42 @@ export const Navbar = () => {
               <SearchBar />
             </div>
 
+            {/*
             <NavLink to="/bookmarks">
-            <FiHeart className="hidden md:block" size={20} />
+              <FiHeart className="hidden md:block" size={20} />
             </NavLink>
+
             <NavLink to="/checkout">
               <FiShoppingCart
                 className="hidden md:block cursor-pointer"
                 size={20}
               />
             </NavLink>
+       */}
+            <NavLink to="/bookmarks">
+              <div className="relative hidden md:block">
+                <FiHeart size={20} />
+                {lovedItems.length > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-red-500 text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">
+                    {lovedItems.length}
+                  </span>
+                )}
+              </div>
+            </NavLink>
+            <NavLink to="/checkout">
+              <div
+                className="relative hidden md:block cursor-pointer"
+                onClick={() => navigate("/checkout")}
+              >
+                <FiShoppingCart size={20} />
+                {cartItems.length > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-black text-white text-xs px-1.5 py-0.5 rounded-full">
+                    {cartItems.reduce((acc, item) => acc + item.quantity, 0)}
+                  </span>
+                )}
+              </div>
+            </NavLink>
+
             {/* Mobile Search Button */}
             <button
               className="md:hidden"

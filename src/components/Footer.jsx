@@ -89,7 +89,7 @@ export const Footer = () => {
     <div className="h-[0.5px] bg-gray-300 mt-8 opacity-20" />
 
     <div className="flex justify-center items-center text-sm text-white opacity-30 py-5">
-     &copy; {new Date().getFullYear()} Ecommerce. All rights reserved.
+     &copy; {new Date().getFullYear()} Ecommerce. All rights reserved
     </div>
   </footer>
   )
