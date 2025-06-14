@@ -1,34 +1,46 @@
-import React from 'react';
-import { FaCcVisa, FaCcMastercard } from 'react-icons/fa';
+import React from "react";
+import { FaCcVisa, FaCcMastercard } from "react-icons/fa";
 
 export const CartSummary = ({ cartItems = [] }) => {
   const subtotal = cartItems.reduce((acc, item) => acc + item.price, 0);
-  const shipping = 0; 
+  const shipping = 0;
   const total = subtotal + shipping;
 
   return (
     <div className="bg-white p-6  w-full space-y-4">
       {cartItems.map((item, idx) => (
         <div key={idx} className="flex items-center gap-4 pb-2">
-          <img src={item.image} alt={item.name} className="w-12 h-12 object-contain" />
-          <span className="flex-1 text-base font-normal text-black">{item.name}</span>
-          <span className="text-base font-normal text-black">${item.price.toFixed(2)}</span>
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-12 h-12 object-contain"
+          />
+          <span className="flex-1 text-base font-normal text-black">
+            {item.name}
+          </span>
+          <span className="text-base font-normal text-black">
+            ${item.price.toFixed(2)}
+          </span>
         </div>
       ))}
 
       <div className="flex justify-between">
         <p className="text-base font-normal text-black">Subtotal</p>
-        <p className="text-base font-normal text-black">${subtotal.toFixed(2)}</p>
+        <p className="text-base font-normal text-black">
+          ${subtotal.toFixed(2)}
+        </p>
       </div>
 
-      <hr className='bg-white opacity-40 my-8'/>
+      <hr className="bg-white opacity-40 my-8" />
 
       <div className="flex justify-between">
         <p className="text-base font-normal text-black">Shipping:</p>
-        <p className="text-base font-normal text-black">{shipping === 0 ? 'FREE' : `$${shipping.toFixed(2)}`}</p>
+        <p className="text-base font-normal text-black">
+          {shipping === 0 ? "FREE" : `$${shipping.toFixed(2)}`}
+        </p>
       </div>
 
-      <hr className='bg-white opacity-40 my-8'/>
+      <hr className="bg-white opacity-40 my-8" />
 
       <div className="flex justify-between text-lg font-bold">
         <p className="text-base font-normal text-black">Total:</p>
@@ -48,7 +60,9 @@ export const CartSummary = ({ cartItems = [] }) => {
 
       <label className="flex items-center gap-2">
         <input type="radio" name="payment" className="accent-[#DB4444]" />
-        <span className="text-base font-normal text-black">Cash on Delivery</span>
+        <span className="text-base font-normal text-black">
+          Cash on Delivery
+        </span>
       </label>
 
       <div className="flex gap-2 mt-2">
@@ -62,7 +76,7 @@ export const CartSummary = ({ cartItems = [] }) => {
         </button>
       </div>
 
-      <button className="bg-[#DB4444] text-white px-6 py-3 rounded text-base font-medium mt-4 hover:bg-red-600 transition">
+      <button className="w-full md:w-max  bg-[#DB4444] text-white px-6 py-3 rounded text-base font-medium mt-4 hover:bg-red-600 transition">
         Place Order
       </button>
     </div>

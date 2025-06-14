@@ -11,7 +11,7 @@ export const ExploreProductsSection = () => {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch("https://fakestoreapi.com/products?limit=12")
+    fetch("https://fakestoreapi.com/products?limit=20")
       .then((res) => res.json())
       .then((data) => setProducts(data));
   }, []);
