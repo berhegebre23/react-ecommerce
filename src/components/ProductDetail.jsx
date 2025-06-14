@@ -1,7 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-import { FiHeart  } from 'react-icons/fi';
+import { FiHeart } from "react-icons/fi";
 import { FaStar, FaTruck, FaUndo } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
+
+import { useShopStore } from "../store/useShopStore";
 
 export const ProductDetail = () => {
   const { id } = useParams();
@@ -10,6 +13,10 @@ export const ProductDetail = () => {
   const [selectedColor, setSelectedColor] = useState("blue");
   const [selectedSize, setSelectedSize] = useState("M");
   const sizes = ["XS", "S", "M", "L", "XL"];
+  const navigate = useNavigate();
+
+  const { lovedItems, toggleLove } = useShopStore();
+  const isLoved = lovedItems.find((item) => item.id === product?.id);
 
   const handleDecrease = () => {
     if (quantity > 1) setQuantity((prev) => prev - 1);
@@ -30,7 +37,6 @@ export const ProductDetail = () => {
   return (
     <div className="flex max-w-7xl mx-auto px-4 py-8 flex-col md:flex-row gap-8">
       <div className="w-full md:w-3/5 grid grid-cols-5 gap-6">
-       
         <div className="col-span-1 flex flex-col gap-y-4">
           {[...Array(4)].map((_, index) => (
             <img
@@ -72,7 +78,7 @@ export const ProductDetail = () => {
           {product.description}
         </p>
 
-        <hr className="my-8"/>
+        <hr className="my-8" />
 
         <div className="flex items-center gap-4">
           <span className="min-w-[80px] font-normal text-xl text-black">
@@ -116,7 +122,9 @@ export const ProductDetail = () => {
         </div>
 
         <div className="flex items-center gap-4 mt-3 mb-0">
-          <span className="min-w-[80px] text-xl font-normal text-black">Size:</span>
+          <span className="min-w-[80px] text-xl font-normal text-black">
+            Size:
+          </span>
           <div className="flex gap-3">
             {sizes.map((size) => (
               <button
@@ -153,12 +161,20 @@ export const ProductDetail = () => {
             </button>
           </div>
 
-          <button className="bg-[#DB4444] hover:bg-red-600 text-white px-6 py-2 rounded shadow">
+          <button
+            onClick={() => navigate("/checkout")}
+            className="bg-[#DB4444] hover:bg-red-600 text-white px-6 py-2 rounded shadow"
+          >
             Buy Now
           </button>
 
-          <button className="p-2 border rounded shadow hover:bg-gray-100">
-           <FiHeart size={20} /> 
+          <button
+            className={` p-2 border rounded shadow hover:bg-gray-100 ${
+              isLoved ? "text-red-500" : "p-2"
+            }`}
+            onClick={() => toggleLove(product)}
+          >
+            <FiHeart size={20} />
           </button>
         </div>
 
