@@ -5,6 +5,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import { ProductCard } from "../components/ProductCard";
 import { FlashSalesHeader } from "./FlashSalesHeader";
+import Button from "./Button";
 
 export const ExploreProductsSection = () => {
   const [products, setProducts] = useState([]);
@@ -70,6 +71,16 @@ export const ExploreProductsSection = () => {
           </SwiperSlide>
         ))}
       </Swiper>
+
+      <div className="flex my-8 items-center justify-center">
+        <Button
+          label="View All Products"
+          onClick={() => navigate("#")}
+          variant="primary"
+          size="lg"
+          rounded="sm"
+        />
+      </div>
     </section>
   );
 };
