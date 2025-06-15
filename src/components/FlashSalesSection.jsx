@@ -1,13 +1,13 @@
 import React from "react";
-import {useState, useEffect } from "react";
-import { FlashSalesHeader } from "./FlashSalesHeader.jsx";
+import { useState, useEffect } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
-import { ReusableButton } from "./ReusableButton.jsx";
-import { ProductCard } from "./ProductCard.jsx";
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from "react-router-dom";
 
+import { ReusableButton } from "./ReusableButton.jsx";
+import { FlashSalesHeader } from "./FlashSalesHeader.jsx";
+import { ProductCard } from "./ProductCard.jsx";
 
 export const FlashSalesSection = () => {
   const [swiperInstance, setSwiperInstance] = useState(null);
