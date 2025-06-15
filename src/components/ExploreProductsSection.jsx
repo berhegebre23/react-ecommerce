@@ -1,14 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
-import { useNavigation } from "react-router-dom";
 import "swiper/css";
 import "swiper/css/navigation";
+import { useNavigate } from 'react-router-dom';
 
 import { ProductCard } from "./ProductCard";
 import { FlashSalesHeader } from "./FlashSalesHeader";
 import { ReusableButton } from "./ReusableButton";
-import { useNavigate } from 'react-router-dom';
 
 export const ExploreProductsSection = () => {
   const [products, setProducts] = useState([]);
