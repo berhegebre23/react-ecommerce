@@ -4,8 +4,7 @@ import { FiHeart } from "react-icons/fi";
 import { FaStar, FaTruck, FaUndo } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 
-import { useShopStore } from "../store/useShopStore";
-
+import { useShopStore } from "@/store/useShopStore";
 export const ProductDetail = () => {
   const { id } = useParams();
   const [product, setProduct] = useState(null);

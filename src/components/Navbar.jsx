@@ -1,9 +1,10 @@
 import React from "react";
 import { useState, useEffect } from "react";
+
 import { NavLink } from "react-router-dom";
 import { FiMenu, FiHeart, FiShoppingCart, FiSearch } from "react-icons/fi";
-import { SearchBar } from "./SearchBar";
 
+import { SearchBar } from "./SearchBar";
 import { MobileSidebar } from "./MobileSidebar";
 import { useShopStore } from "../store/useShopStore";
 
@@ -44,7 +45,7 @@ export const Navbar = () => {
           <div className="flex items-center space-x-8 md:space-x-24 bg-blue">
             <h1 className="text-xl font-bold text-black text-center">
               {" "}
-              Ecommerce
+              ECOMMERCE
             </h1>
             <nav className="hidden md:flex items-center space-x-8">
               {["/", "/contact"].map((path, i) => (

@@ -1,9 +1,7 @@
 import React from 'react'
+
 import CirclePhone from '../assets/icons-phone.svg';
 import CircleMail from '../assets/icons-mail.svg';
-
-
-
 
 export const Contact = () => {
   return (

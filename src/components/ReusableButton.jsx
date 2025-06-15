@@ -1,7 +1,7 @@
-// Button.jsx
 import React from "react";
 import { COLORS } from "../constants/colors";
-const Button = ({ label, onClick, fontSize = '1.rem',fontWeight = "500", backgroundColor = "buttonColor", textColor = "primary" }) => {
+
+export const ReusableButton = ({ label, onClick, fontSize = '1.rem',fontWeight = "500", backgroundColor = "buttonColor", textColor = "primary" }) => {
   return (
     <button
       onClick={onClick}
@@ -21,4 +21,3 @@ const Button = ({ label, onClick, fontSize = '1.rem',fontWeight = "500", backgro
   );
 };
 
-export default Button;

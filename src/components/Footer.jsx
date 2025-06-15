@@ -1,5 +1,4 @@
 import React from 'react'
-import { NavLink } from 'react-router-dom';
 import GooglePlay from '../assets/google-play-store-logo.svg';
 import AppStore from '../assets/appstore.svg';
 import QRCode from '../assets/Qrcode.svg';
