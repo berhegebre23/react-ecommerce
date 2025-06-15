@@ -31,41 +31,45 @@ export const ExploreProductsSection = () => {
         onPrev={null}
         onNext={null}
       />
-      <Swiper
-        slidesPerView={4}
-        spaceBetween={20}
-        modules={[Navigation]}
-        className="mySwiper my-8"
-        breakpoints={{
-          320: { slidesPerView: 1.2 },
-          640: { slidesPerView: 2 },
-          1024: { slidesPerView: 4 },
-        }}
-      >
-        {firstRow.map((product) => (
-          <SwiperSlide key={product.id}>
-            <ProductCard product={product} />
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      <div role="region" aria-label="Products From Store">
+        <Swiper
+          slidesPerView={4}
+          spaceBetween={20}
+          modules={[Navigation]}
+          className="mySwiper my-8"
+          breakpoints={{
+            320: { slidesPerView: 1.2 },
+            640: { slidesPerView: 2 },
+            1024: { slidesPerView: 4 },
+          }}
+        >
+          {firstRow.map((product) => (
+            <SwiperSlide key={product.id}>
+              <ProductCard product={product} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
 
-      <Swiper
-        slidesPerView={4}
-        spaceBetween={20}
-        modules={[Navigation]}
-        className="mySwiper"
-        breakpoints={{
-          320: { slidesPerView: 1.2 },
-          640: { slidesPerView: 2 },
-          1024: { slidesPerView: 4 },
-        }}
-      >
-        {secondRow.map((product) => (
-          <SwiperSlide key={product.id}>
-            <ProductCard product={product} />
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      <div role="region" aria-label="Products From Store">
+        <Swiper
+          slidesPerView={4}
+          spaceBetween={20}
+          modules={[Navigation]}
+          className="mySwiper"
+          breakpoints={{
+            320: { slidesPerView: 1.2 },
+            640: { slidesPerView: 2 },
+            1024: { slidesPerView: 4 },
+          }}
+        >
+          {secondRow.map((product) => (
+            <SwiperSlide key={product.id}>
+              <ProductCard product={product} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
 
       <div className="flex my-8 items-center justify-center">
         <ReusableButton

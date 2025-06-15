@@ -19,17 +19,17 @@ export const Footer = () => {
           <h3 className="text-white font-medium text-xl mb-6">Support</h3>
           <ul className="text-white space-y-2 text-sm text-center md:text-start">
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/" aria-label="Location" className="hover:underline">
                 Addis Ababa, Ethiopia
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/" aria-label="Email" className="hover:underline">
                 berrygebre@adler.cx
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/" aria-label="Phone" className="hover:underline">
                 +1111-1111-1111
               </a>
             </li>
@@ -41,27 +41,27 @@ export const Footer = () => {
           <h3 className="text-white font-medium text-xl mb-6">Account</h3>
           <ul className="text-white space-y-2 text-sm text-center md:text-start">
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/checkout" aria-label="My account" className="hover:underline">
                 My Account
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/checkout" aria-label="Log In" className="hover:underline">
                 Login / Register
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/checkout" aria-label="Car" className="hover:underline">
                 Cart
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/checkout" aria-label="Wishlist" className="hover:underline">
                 Wishlist
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/checkout" aria-label="Shop"className="hover:underline">
                 Shop
               </a>
             </li>
@@ -73,22 +73,22 @@ export const Footer = () => {
           <h3 className="text-white font-medium text-xl mb-6">Quick Link</h3>
           <ul className="space-y-3 text-sm text-white text-center md:text-start">
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/contact" aria-label="Privacy Policy" className="hover:underline">
                 Privacy Policy
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/contact" aria-label="Terms Of Use" className="hover:underline">
                 Terms Of Use
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/contact" aria-label="FAQ" className="hover:underline">
                 FAQ
               </a>
             </li>
             <li>
-              <a href="#" className="hover:underline">
+              <a href="/contact" aria-label="Contact" className="hover:underline">
                 Contact
               </a>
             </li>
@@ -107,19 +107,19 @@ export const Footer = () => {
             <div className="flex-shrink-1">
               <img
                 src={QRCode}
-                alt="QR Code"
+                alt="QR code to download our app"
                 className="sm:w-[96px] h-auto object-contain"
               />
             </div>
             <div className="flex flex-col justify-between h-full">
               <img
                 src={GooglePlay}
-                alt="Google Play"
+                alt="Download from Google Play"
                 className="w-[120px] h-auto object-contain"
               />
               <img
                 src={AppStore}
-                alt="App Store"
+                alt="Download from Apple App Store"
                 className="w-[120px] h-auto object-contain"
               />
             </div>
@@ -127,16 +127,16 @@ export const Footer = () => {
 
           {/* Social Icons */}
           <div className="flex w-[200px]  md:w-full mx-auto mt-4 justify-around">
-            <a href="#" className="text-white hover:text-gray-500">
+            <a href="/" aria-label="Facebook button" className="text-white hover:text-gray-500">
               <FaFacebookF size={24} />
             </a>
-            <a href="#" className="text-white hover:text-gray-500">
+            <a href="/" aria-label="Twitter button" className="text-white hover:text-gray-500">
               <FaTwitter size={24} />
             </a>
-            <a href="#" className="text-white hover:text-gray-500">
+            <a href="/" aria-label="Instagram button" className="text-white hover:text-gray-500">
               <FaInstagram size={24} />
             </a>
-            <a href="#" className=" text-white hover:text-gray-500">
+            <a href="/" aria-label="LinkedIn button" className=" text-white hover:text-gray-500">
               <FaLinkedinIn size={24} />
             </a>
           </div>
