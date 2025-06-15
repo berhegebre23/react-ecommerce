@@ -55,22 +55,25 @@ export const Contact = () => {
                <input
                 type="text"
                 name="name"
+                aria-label="Your name"
                 placeholder="Your Name *"
-                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
+                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none focus:ring-2 focus:ring-red-400"
                 />
 
                 <input
                 type="email"
                 name="email"
+                aria-label="Your Email"
                 placeholder="Your Email *"
-                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none"
+                className="w-full mb-3 md:mb-0 md:flex-1 p-3  bg-gray-100  rounded focus:outline-none focus:ring-2 focus:ring-red-400"
                 />
 
                 <input
                 type="tel"
                 name="phone"
+                aria-label="Your Phone"
                 placeholder="Your Phone *"
-                className="w-full md:flex-1 p-3  bg-gray-100  rounded focus:outline-none "
+                className="w-full md:flex-1 p-3  bg-gray-100  rounded focus:outline-none focus:ring-2 focus:ring-red-400"
                 />
                 
             </div>
@@ -78,14 +81,16 @@ export const Contact = () => {
             <textarea
                 name="message"
                 rows="7"
+                aria-label="Your Message"
                 placeholder="Your Message"
-                className="w-full my-6 p-2  bg-gray-100  rounded focus:outline-none"
+                className="w-full my-6 p-2  bg-gray-100  rounded focus:outline-none focus:ring-2 focus:ring-red-400"
             ></textarea>
 
             <div className="flex justify-center md:justify-end">
                    <button
                     type="submit"
-                    className="bg-[#DB4444] text-white text-base px-10 py-3 rounded">
+                    aria-label="Send message"
+                    className="bg-[#DB4444] text-white text-base px-10 py-3 rounded focus:ring-2 focus:ring-red-400">
                     Send Massage
                    </button>
              </div>

@@ -89,6 +89,7 @@ export const ProductDetail = () => {
                 type="radio"
                 name="color"
                 value="blue"
+                aria-label="Choose color"
                 checked={selectedColor === "blue"}
                 onChange={() => setSelectedColor("blue")}
                 className="hidden"
@@ -106,6 +107,7 @@ export const ProductDetail = () => {
                 type="radio"
                 name="color"
                 value="amber"
+                aria-label="Choose color"
                 checked={selectedColor === "amber"}
                 onChange={() => setSelectedColor("amber")}
                 className="hidden"
@@ -128,6 +130,7 @@ export const ProductDetail = () => {
             {sizes.map((size) => (
               <button
                 key={size}
+                aria-label="Choose size"
                 onClick={() => setSelectedSize(size)}
                 className={`px-3 py-1 border rounded shadow-sm ${
                   selectedSize === size
@@ -145,6 +148,7 @@ export const ProductDetail = () => {
           <div className="flex items-center border rounded">
             <button
               onClick={handleDecrease}
+              aria-label="Decrease Quantity"
               className="px-3 py-1 text-lg font-bold"
             >
               -
@@ -154,6 +158,7 @@ export const ProductDetail = () => {
             <span className="px-4 py-1">{quantity}</span>
             <button
               onClick={handleIncrease}
+              aria-label="Increase Quantity"
               className="px-3 py-1 text-lg font-bold bg-amber-500 text-white"
             >
               +
@@ -162,6 +167,7 @@ export const ProductDetail = () => {
 
           <button
             onClick={() => navigate("/checkout")}
+            aria-label="Buy now"
             className="bg-[#DB4444] hover:bg-red-600 text-white px-6 py-2 rounded shadow"
           >
             Buy Now
@@ -171,6 +177,7 @@ export const ProductDetail = () => {
             className={` p-2 border rounded shadow hover:bg-gray-100 ${
               isLoved ? "text-red-500" : "p-2"
             }`}
+            aria-label="Bookmark item"
             onClick={() => toggleLove(product)}
           >
             <FiHeart size={20} />
