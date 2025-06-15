@@ -50,7 +50,7 @@ export const ProductDetail = () => {
         <div className="col-span-4 flex max-h-[532px] justify-center items-center bg-[#F5F5F5] p-4 rounded shadow">
           <img
             src={product.image}
-            alt={product.title}
+            alt={product.title || "product from store"}
             className="object-contain h-[400px]"
           />
         </div>

@@ -12,7 +12,7 @@ export const CartSummary = ({ cartItems = [] }) => {
         <div key={idx} className="flex items-center gap-4 pb-2">
           <img
             src={item.image}
-            alt={item.name}
+            alt={item.name || "Item from store"}
             className="w-12 h-12 object-contain"
           />
           <span className="flex-1 text-base font-normal text-black">

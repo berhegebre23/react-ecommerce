@@ -1,6 +1,6 @@
 import React from "react";
-import { COLORS } from "../constants/colors";
 
+import { COLORS } from "@/constants/colors";
 export const ReusableButton = ({ label, onClick, fontSize = '1.rem',fontWeight = "500", backgroundColor = "buttonColor", textColor = "primary" }) => {
   return (
     <button

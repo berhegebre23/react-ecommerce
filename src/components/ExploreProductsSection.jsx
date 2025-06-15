@@ -3,7 +3,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from "react-router-dom";
 
 import { ProductCard } from "./ProductCard";
 import { FlashSalesHeader } from "./FlashSalesHeader";
@@ -70,7 +70,7 @@ export const ExploreProductsSection = () => {
       <div className="flex my-8 items-center justify-center">
         <ReusableButton
           label="View All Products"
-          onClick={() => navigate('/checkout')}
+          onClick={() => navigate("/checkout")}
           variant="primary"
           size="lg"
           rounded="sm"
