@@ -40,7 +40,7 @@ export const CheckoutPage = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-12">
-      <h2 className="text-4xl font-medium mb-8">Billing Details</h2>
+      <h1 className="text-4xl font-medium mb-8">Billing Details</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         <form className="space-y-5">
@@ -56,6 +56,7 @@ export const CheckoutPage = () => {
             <input
               type="checkbox"
               checked={saveInfo}
+              aria-level="Save this"
               onChange={() => setSaveInfo(!saveInfo)}
               className="accent-red-500 mt-1 p-5"
             />

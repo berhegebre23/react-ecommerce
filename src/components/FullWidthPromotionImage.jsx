@@ -6,7 +6,7 @@ export const FullWidthPromotionImage = ({
 }) => {
   return (
     <div className="w-full mx-4 mt-20 mb-8  max-w-screen-xl ">
-      <img src={src} alt={alt} className="w-full object-cover  max-h-[400px]" />
+      <img src={src} alt={alt} loading="lazy" className="w-full object-cover  max-h-[400px]" />
     </div>
   );
 };

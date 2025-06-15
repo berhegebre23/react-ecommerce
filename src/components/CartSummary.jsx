@@ -13,6 +13,7 @@ export const CartSummary = ({ cartItems = [] }) => {
           <img
             src={item.image}
             alt={item.name || "Item from store"}
+            loading="lazy"
             className="w-12 h-12 object-contain"
           />
           <span className="flex-1 text-base font-normal text-black">
@@ -68,15 +69,16 @@ export const CartSummary = ({ cartItems = [] }) => {
       <div className="flex gap-2 mt-2">
         <input
           type="text"
+          aria-label="Coupon Code"
           placeholder="Coupon Code"
-          className="flex-4 border border-gray-300 rounded px-3 py-2 text-sm focus:outline-none"
+          className="flex-4 border border-gray-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-red-400"
         />
-        <button className="flex-3 bg-[#DB4444] text-white px-4 py-2 rounded text-base font-medium hover:bg-red-600 transition">
+        <button aria-label="Coupon Code" className="flex-3 bg-[#DB4444] text-[#F1F1F1] px-4 py-2 rounded text-base font-medium hover:bg-red-600 transition">
           Apply Coupon
         </button>
       </div>
 
-      <button className="w-full md:w-max  bg-[#DB4444] text-white px-6 py-3 rounded text-base font-medium mt-4 hover:bg-red-600 transition">
+      <button aria-label="Place order" className="w-full md:w-max  bg-[#DB4444] text-[#F1F1F1] px-6 py-3 rounded text-base font-medium mt-4 hover:bg-red-600 transition">
         Place Order
       </button>
     </div>

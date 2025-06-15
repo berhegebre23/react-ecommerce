@@ -63,6 +63,7 @@ export const ProductCard = ({ product }) => {
             className={`bg-white p-2 rounded-full shadow hover:bg-gray-100 ${
               isLoved ? "text-red-500" : "p-2"
             }`}
+            aria-label="Bookmark"
             onClick={() => toggleLove(product)}
           >
             <FiHeart size={15} />
@@ -72,6 +73,7 @@ export const ProductCard = ({ product }) => {
             onClick={(e) => {
               e.stopPropagation();
             }}
+            aria-label="Seen"
             className="bg-white p-2 rounded-full shadow hover:bg-gray-100"
           >
             <FiEye size={15} />
@@ -80,6 +82,7 @@ export const ProductCard = ({ product }) => {
 
         {hovered && (
           <button
+          aria-label="Add to cart"
             className="absolute bottom-0 w-full bg-black  text-white text-base font-medium py-3"
             onClick={() => addToCart(product)}
           >

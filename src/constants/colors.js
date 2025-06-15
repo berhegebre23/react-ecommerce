@@ -1,5 +1,5 @@
 export const COLORS = {
-    primary: '#ffffff', 
+    primary: '#F1F1F1', 
     secondary: '#000000',
     buttonColor:'#DB4444',
     buttonColorSecondary: '#E07575',

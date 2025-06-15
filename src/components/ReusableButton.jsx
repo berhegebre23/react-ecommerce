@@ -5,6 +5,7 @@ export const ReusableButton = ({ label, onClick, fontSize = '1.rem',fontWeight =
   return (
     <button
       onClick={onClick}
+      aria-label="Submit"
       style={{
         backgroundColor: COLORS[backgroundColor],
         color: COLORS[textColor],
