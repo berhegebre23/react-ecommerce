@@ -34,7 +34,7 @@ export const FlashSalesSection = () => {
         <FlashSalesHeader onPrev={handlePrev} onNext={handleNext} />
       </div>
 
-      <div className="flex flex-[10] p-4">
+      <div className="flex flex-[10] py-4" role="region" aria-label="Products From Store">
         <Swiper
           slidesPerView={1}
           spaceBetween={20}
