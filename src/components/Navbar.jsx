@@ -73,7 +73,7 @@ export const Navbar = () => {
               <SearchBar />
             </div>
 
-            <NavLink to="/bookmarks">
+            <NavLink to="/bookmarks" aria-label="View Bookmarks">
               <div className="relative hidden md:block">
                 <FiHeart size={20} />
                 {lovedItems.length > 0 && (
@@ -83,7 +83,7 @@ export const Navbar = () => {
                 )}
               </div>
             </NavLink>
-            <NavLink to="/checkout">
+            <NavLink to="/checkout" aria-label="Go to Checkout">
               <div
                 className="relative hidden md:block cursor-pointer">
                 <FiShoppingCart size={20} />
@@ -98,12 +98,13 @@ export const Navbar = () => {
             {/* Mobile Search Button */}
             <button
               className="md:hidden"
+              aria-label="Search"
               onClick={() => setIsMobileSearchOpen(!isMobileSearchOpen)}
             >
               <FiSearch size={20} />
             </button>
 
-            <button className="md:hidden" onClick={() => setSidebarOpen(true)}>
+            <button aria-label="Menu" className="md:hidden" onClick={() => setSidebarOpen(true)}>
               <FiMenu size={24} />
             </button>
           </div>

@@ -1,7 +1,7 @@
 import React from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination,A11y } from "swiper/modules";
+import { Pagination} from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 
@@ -18,7 +18,7 @@ export const HeroBanner = () => {
     <section className="w-full px-4 py-8">
       <div className="max-w-4xl mx-auto overflow-hidden" role="region" aria-label="Featured Products Banner">
         <Swiper
-          modules={[Pagination,A11y]}
+          modules={[Pagination]}
           pagination={{ clickable: true }}
           loop={true}
           className="w-full h-64 md:h-[320px]"

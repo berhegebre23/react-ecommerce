@@ -90,7 +90,7 @@ export const Contact = () => {
                    <button
                     type="submit"
                     aria-label="Send message"
-                    className="bg-[#DB4444] text-white text-base px-10 py-3 rounded focus:ring-2 focus:ring-red-400">
+                    className="bg-[#DB4444] text-[text-[#F1F1F1]] text-base px-10 py-3 rounded focus:ring-2 focus:ring-red-400">
                     Send Massage
                    </button>
              </div>

@@ -108,18 +108,21 @@ export const Footer = () => {
               <img
                 src={QRCode}
                 alt="QR code to download our app"
+                loading="lazy"
                 className="sm:w-[96px] h-auto object-contain"
               />
             </div>
             <div className="flex flex-col justify-between h-full">
               <img
                 src={GooglePlay}
+                loading="lazy"
                 alt="Download from Google Play"
                 className="w-[120px] h-auto object-contain"
               />
               <img
                 src={AppStore}
                 alt="Download from Apple App Store"
+                loading="lazy"
                 className="w-[120px] h-auto object-contain"
               />
             </div>
@@ -145,7 +148,7 @@ export const Footer = () => {
 
       <div className="h-[0.5px] bg-gray-300 mt-8 opacity-20" />
 
-      <div className="flex justify-center items-center text-sm text-white opacity-30 py-5">
+      <div className="flex justify-center items-center text-sm text-gray-400 py-5">
         &copy; {new Date().getFullYear()} Ecommerce. All rights reserved
       </div>
     </footer>
