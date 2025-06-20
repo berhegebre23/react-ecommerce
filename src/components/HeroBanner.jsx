@@ -46,7 +46,7 @@ export const HeroBanner = () => {
                 src={src}
                 loading="lazy"
                 alt={`Online fashion shopping ${idx + 1}`}
-                className="w-full h-full object-fill md:object-cover"
+                className="w-full h-full object-contain md:object-cover"
               />
             </SwiperSlide>
           ))}

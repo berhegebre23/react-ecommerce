@@ -13,7 +13,7 @@ export const FullWidthPromotionImage = () => {
         src={image}
         alt="Big Promotion Banner"
         loading="lazy"
-        className="w-full object-fill md:object-cover h:164 md:max-h-[400px]"
+        className="w-full object-contain md:object-cover h:164 md:max-h-[400px]"
       />
     </div>
   );
