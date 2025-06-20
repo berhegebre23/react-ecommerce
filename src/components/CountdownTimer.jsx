@@ -1,40 +1,41 @@
 import React, { useState, useEffect } from "react";
 
- export const CountdownTimer = ({ targetDate }) => {
-  const calculateTimeLeft = () => {
-    const difference = +new Date(targetDate) - +new Date();
-    let timeLeft = {
-      Days: "00",
-      Hours: "00",
-      Minutes: "00",
-      Seconds: "00",
-    };
-
-    if (difference > 0) {
-      timeLeft = {
-        Days: String(Math.floor(difference / (1000 * 60 * 60 * 24))).padStart(
-          2,
-          "0"
-        ),
-        Hours: String(
-          Math.floor((difference / (1000 * 60 * 60)) % 24)
-        ).padStart(2, "0"),
-        Minutes: String(Math.floor((difference / 1000 / 60) % 60)).padStart(
-          2,
-          "0"
-        ),
-        Seconds: String(Math.floor((difference / 1000) % 60)).padStart(2, "0"),
-      };
-    }
-
-    return timeLeft;
+const calculateTimeLeft = (targetDate) => {
+  const difference = +new Date(targetDate) - +new Date();
+  let timeLeft = {
+    Days: "00",
+    Hours: "00",
+    Minutes: "00",
+    Seconds: "00",
   };
+
+  if (difference > 0) {
+    timeLeft = {
+      Days: String(Math.floor(difference / (1000 * 60 * 60 * 24))).padStart(
+        2,
+        "0"
+      ),
+      Hours: String(
+        Math.floor((difference / (1000 * 60 * 60)) % 24)
+      ).padStart(2, "0"),
+      Minutes: String(Math.floor((difference / 1000 / 60) % 60)).padStart(
+        2,
+        "0"
+      ),
+      Seconds: String(Math.floor((difference / 1000) % 60)).padStart(2, "0"),
+    };
+  }
+
+  return timeLeft;
+};
+
+ export const CountdownTimer = ({ targetDate }) => {
 
   const [timeLeft, setTimeLeft] = useState(calculateTimeLeft());
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setTimeLeft(calculateTimeLeft());
+      setTimeLeft(calculateTimeLeft(targetDate));
     }, 1000);
     return () => clearInterval(timer);
   }, [targetDate]);
