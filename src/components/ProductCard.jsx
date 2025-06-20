@@ -51,8 +51,9 @@ export const ProductCard = ({ product }) => {
           <Link to={`/product/${product.id}`} className="block">
             <img
               src={imageSrc || PlaceHolderImage}
-              alt={product.name ||"Image from store"}
+              alt={product.name || "Image from store"}
               onError={handleImageError}
+              loading="lazy"
               className="w-full h-full object-contain"
             />
           </Link>
@@ -82,7 +83,7 @@ export const ProductCard = ({ product }) => {
 
         {hovered && (
           <button
-          aria-label="Add to cart"
+            aria-label="Add to cart"
             className="absolute bottom-0 w-full bg-black  text-white text-base font-medium py-3"
             onClick={() => addToCart(product)}
           >

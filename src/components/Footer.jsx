@@ -3,6 +3,7 @@ import GooglePlay from "../assets/google-play-store-logo.svg";
 import AppStore from "../assets/appstore.svg";
 import QRCode from "../assets/Qrcode.svg";
 
+
 import {
   FaFacebookF,
   FaTwitter,

@@ -56,7 +56,7 @@ export const CheckoutPage = () => {
             <input
               type="checkbox"
               checked={saveInfo}
-              aria-level="Save this"
+              aria-level="Save this information"
               onChange={() => setSaveInfo(!saveInfo)}
               className="accent-red-500 mt-1 p-5"
             />

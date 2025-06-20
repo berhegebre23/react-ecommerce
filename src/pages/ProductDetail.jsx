@@ -6,6 +6,7 @@ import { useNavigate } from "react-router-dom";
 
 import { useShopStore } from "@/store/useShopStore";
 export const ProductDetail = () => {
+  
   const { id } = useParams();
   const [product, setProduct] = useState(null);
   const [quantity, setQuantity] = useState(1);

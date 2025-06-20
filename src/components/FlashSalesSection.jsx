@@ -34,12 +34,12 @@ export const FlashSalesSection = () => {
         <FlashSalesHeader onPrev={handlePrev} onNext={handleNext} />
       </div>
 
-      <div className="flex flex-[10] py-4" role="region" aria-label="Products From Store">
+      <div className="flex flex-[10] py-4 justify-center" role="region" aria-label="Products From Store">
         <Swiper
           slidesPerView={1}
           spaceBetween={20}
           onSwiper={setSwiperInstance}
-          className="w-full h-64 md:h-[360px]"
+          className="w-[300px] md:w-full h-92 md:h-[360px]"
           breakpoints={{
             640: { slidesPerView: 1 },
             768: { slidesPerView: 3 },
@@ -47,7 +47,7 @@ export const FlashSalesSection = () => {
           }}
         >
           {flashyProducts.map((product) => (
-            <SwiperSlide key={product.id}>
+            <SwiperSlide key={product.id} className="flex justify-center">
               <ProductCard product={product} />
             </SwiperSlide>
           ))}

@@ -33,7 +33,7 @@ export const FlashSalesHeader = ({
         <div className="flex flex-[1] md:flex-[2]  ml-4 justify-end">
           <div className="flex">
             <button
-            aria-label="Previous"
+              aria-label="Previous"
               onClick={onPrev}
               className=" flex justify-center m-auto p-3  bg-gray-100 rounded-full hover:bg-gray-200 transition "
             >
