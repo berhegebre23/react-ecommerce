@@ -11,8 +11,7 @@ import FirstBannerMobile from "@/assets/banners/first-banner-mobile.avif";
 
 export const HeroBanner = () => {
   {
-
-  /*
+    /*
     const slides = [
         "https://img.freepik.com/premium-photo/online-fashion-shopping-with-laptop_23-2150400642.jpg?semt=ais_hybrid&w=740",
         "https://img.freepik.com/free-photo/laptop-shopping-bags-online-shopping-concept_1423-189.jpg?semt=ais_hybrid&w=740",

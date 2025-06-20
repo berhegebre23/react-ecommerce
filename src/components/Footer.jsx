@@ -3,7 +3,6 @@ import GooglePlay from "../assets/google-play-store-logo.svg";
 import AppStore from "../assets/appstore.svg";
 import QRCode from "../assets/Qrcode.svg";
 
-
 import {
   FaFacebookF,
   FaTwitter,
@@ -42,12 +41,20 @@ export const Footer = () => {
           <h3 className="text-white font-medium text-xl mb-6">Account</h3>
           <ul className="text-white space-y-2 text-sm text-center md:text-start">
             <li>
-              <a href="/checkout" aria-label="My account" className="hover:underline">
+              <a
+                href="/checkout"
+                aria-label="My account"
+                className="hover:underline"
+              >
                 My Account
               </a>
             </li>
             <li>
-              <a href="/checkout" aria-label="Log In" className="hover:underline">
+              <a
+                href="/checkout"
+                aria-label="Log In"
+                className="hover:underline"
+              >
                 Login / Register
               </a>
             </li>
@@ -57,12 +64,16 @@ export const Footer = () => {
               </a>
             </li>
             <li>
-              <a href="/checkout" aria-label="Wishlist" className="hover:underline">
+              <a
+                href="/checkout"
+                aria-label="Wishlist"
+                className="hover:underline"
+              >
                 Wishlist
               </a>
             </li>
             <li>
-              <a href="/checkout" aria-label="Shop"className="hover:underline">
+              <a href="/checkout" aria-label="Shop" className="hover:underline">
                 Shop
               </a>
             </li>
@@ -74,12 +85,20 @@ export const Footer = () => {
           <h3 className="text-white font-medium text-xl mb-6">Quick Link</h3>
           <ul className="space-y-3 text-sm text-white text-center md:text-start">
             <li>
-              <a href="/contact" aria-label="Privacy Policy" className="hover:underline">
+              <a
+                href="/contact"
+                aria-label="Privacy Policy"
+                className="hover:underline"
+              >
                 Privacy Policy
               </a>
             </li>
             <li>
-              <a href="/contact" aria-label="Terms Of Use" className="hover:underline">
+              <a
+                href="/contact"
+                aria-label="Terms Of Use"
+                className="hover:underline"
+              >
                 Terms Of Use
               </a>
             </li>
@@ -89,7 +108,11 @@ export const Footer = () => {
               </a>
             </li>
             <li>
-              <a href="/contact" aria-label="Contact" className="hover:underline">
+              <a
+                href="/contact"
+                aria-label="Contact"
+                className="hover:underline"
+              >
                 Contact
               </a>
             </li>
@@ -131,16 +154,32 @@ export const Footer = () => {
 
           {/* Social Icons */}
           <div className="flex w-[200px]  md:w-full mx-auto mt-4 justify-around">
-            <a href="/" aria-label="Facebook button" className="text-white hover:text-gray-500">
+            <a
+              href="/"
+              aria-label="Facebook button"
+              className="text-white hover:text-gray-500"
+            >
               <FaFacebookF size={24} />
             </a>
-            <a href="/" aria-label="Twitter button" className="text-white hover:text-gray-500">
+            <a
+              href="/"
+              aria-label="Twitter button"
+              className="text-white hover:text-gray-500"
+            >
               <FaTwitter size={24} />
             </a>
-            <a href="/" aria-label="Instagram button" className="text-white hover:text-gray-500">
+            <a
+              href="/"
+              aria-label="Instagram button"
+              className="text-white hover:text-gray-500"
+            >
               <FaInstagram size={24} />
             </a>
-            <a href="/" aria-label="LinkedIn button" className=" text-white hover:text-gray-500">
+            <a
+              href="/"
+              aria-label="LinkedIn button"
+              className=" text-white hover:text-gray-500"
+            >
               <FaLinkedinIn size={24} />
             </a>
           </div>
