@@ -62,6 +62,7 @@ export const FlashSalesSection = () => {
           variant="primary"
           size="lg"
           rounded="sm"
+          textColor="#FFFFFF"
         />
       </div>
     </section>

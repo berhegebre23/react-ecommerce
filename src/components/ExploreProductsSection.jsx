@@ -78,6 +78,7 @@ export const ExploreProductsSection = () => {
           variant="primary"
           size="lg"
           rounded="sm"
+          textColor="#FFFFFF"
         />
       </div>
     </section>
